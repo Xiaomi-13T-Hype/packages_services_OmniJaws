@@ -148,4 +148,71 @@
     <string name="omnijaws_service_error_location">Местоположение недоступно</string>
     <string name="omnijaws_service_error_network">Нет сети</string>
 
+    <string name="location_browse_activity_title">Выбор местоположения</string>
+    <string name="location_query_hint">Поиск местоположения</string>
+
+    <!-- Categories -->
+    <string name="category_api">API</string>
+    <string name="category_appearance">Внешний вид</string>
+    <string name="category_general">Основные</string>
+
+    <!-- Location & permissions -->
+    <string name="custom_location_summary">Использовать выбранное вручную местоположение</string>
+    <string name="grant_location_permission_title">Предоставить доступ к местоположению</string>
+    <string name="grant_location_permission_summary">Необходимо для автоматического определения местоположения</string>
+
+    <!-- Dashboard & UI -->
+    <string name="dashboard_error_subtitle">Проверьте настройки или обновите данные</string>
+    <string name="dashboard_provider_attribution">Данные о погоде предоставлены %1$s</string>
+    <string name="daylight_duration_format">%1$d ч %2$d мин</string>
+    <string name="menu">Меню</string>
+    <string name="weather_last_update_never">Никогда</string>
+
+    <!-- Weather details -->
+    <string name="detail_dew_point">Точка росы</string>
+    <string name="detail_feels_like">Ощущается как</string>
+    <string name="detail_humidity">Влажность</string>
+    <string name="detail_pressure">Давление</string>
+    <string name="detail_sunrise_sunset">Восход и закат</string>
+    <string name="detail_uv_index">УФ-индекс</string>
+    <string name="detail_visibility">Видимость</string>
+    <string name="detail_wind">Ветер</string>
+
+    <!-- Dew point levels -->
+    <string name="dew_point_comfortable">Комфортно</string>
+    <string name="dew_point_dry">Сухо</string>
+    <string name="dew_point_humid">Влажно</string>
+    <string name="dew_point_slightly_humid">Умеренно влажно</string>
+
+    <!-- Forecast -->
+    <string name="forecast_card_title">Прогноз на несколько дней</string>
+    <string name="forecast_show_less">Показать меньше</string>
+    <string name="forecast_show_more">Показать больше</string>
+    <string name="forecast_today">Сегодня</string>
+
+    <!-- Levels -->
+    <string name="pressure_level_high">Высокое</string>
+    <string name="pressure_level_low">Низкое</string>
+    <string name="pressure_level_normal">Нормальное</string>
+    <string name="temperature_high">Макс.</string>
+    <string name="temperature_low">Мин.</string>
+
+    <!-- Themes & icons -->
+    <string name="icon_theme_title">Тема значков</string>
+    <string name="theme_follow_app">Как в приложении</string>
+    <string name="theme_follow_widget">Как в виджете</string>
+
+    <!-- UV levels -->
+    <string name="uv_level_extreme">Экстремальный</string>
+    <string name="uv_level_high">Высокий</string>
+    <string name="uv_level_low">Низкий</string>
+    <string name="uv_level_moderate">Умеренный</string>
+    <string name="uv_level_very_high">Очень высокий</string>
+
+    <!-- Visibility levels -->
+    <string name="visibility_level_clear">Ясно</string>
+    <string name="visibility_level_good">Хорошая</string>
+    <string name="visibility_level_moderate">Умеренная</string>
+    <string name="visibility_level_poor">Плохая</string>
+    <string name="visibility_subtitle">км \u00b7 %1$s</string>
 </resources>
