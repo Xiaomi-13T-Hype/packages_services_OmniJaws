@@ -21,60 +21,69 @@
     <string name="activity_title">Погода</string>
 
     <!-- Settings -->
-    <string name="weather_config_title">Параметры службы</string>
+    <string name="weather_config_title">Настройки службы</string>
     <string name="category_general">Общие</string>
     <string name="category_appearance">Внешний вид</string>
     <string name="category_api">API</string>
     <string name="enable_title">Включить</string>
-    <string name="provider_title">Провайдер погоды</string>
-    <string name="units_title">Единица измерения</string>
-    <string name="weather_progress_title">Проверка местоположения</string>
-    <string name="weather_select_location">Выбрать местоположение</string>
-    <string name="custom_location_title">Настройки местоположения</string>
-    <string name="weather_custom_location_dialog_title">Введите местоположение</string>
-    <string name="weather_custom_location_title">Местоположение</string>
-    <string name="weather_custom_location_missing">Установить свое местоположение</string>
-    <string name="weather_retrieve_location_dialog_title">Невозможно получить местоположение!</string>
-    <string name="weather_retrieve_location_dialog_message">Определение местоположения по сети выключено.\n\nВведите местоположение вручную или включите определение местоположения по сети</string>
-    <string name="weather_retrieve_location_dialog_enable_button">Включить</string>
-    <string name="settings_title">Настройки</string>
-    <string name="auto_update_title">Автоматические обновления</string>
+    <string name="provider_title">Поставщик погоды</string>
+    <string name="units_title">Единицы измерения</string>
     <string name="unit_metric">Метрическая (\u00b0C)</string>
-    <string name="unit_imperial">Формат (\u00b0F)</string>
-    <string name="update">Обновить</string>
-    <string name="update_interval_title">Частота обновления</string>
+    <string name="unit_imperial">Имперская (\u00b0F)</string>
+    <string name="update_interval_title">Интервал обновления</string>
     <string name="interval_1_hour">1 час</string>
     <string name="interval_2_hour">2 часа</string>
     <string name="interval_4_hour">4 часа</string>
     <string name="interval_6_hour">6 часов</string>
     <string name="interval_12_hour">12 часов</string>
-    <string name="weather_tile_title">Погода</string>
-    <string name="weather_icon_pack_title">Набор значков \"Погода\"</string>
-    <string name="weather_icon_pack_playstore">Поиск наборов значков</string>
-    <string name="service_disabled">Выключено</string>
-    <string name="service_error">Ошибка</string>
     <string name="last_update_time">Время последнего обновления</string>
-    <string name="api_key_note">Для работы Pirate Weather необходим API-ключ, а для OpenWeatherMap рекомендуется использовать пользовательский OWM-ключ. Нажмите на поле «Время последнего обновления», чтобы принудительно обновить и протестировать свои ключи</string>
-    <string name="api_links_note"><![CDATA[Получение ключа API: <a href="https://pirate-weather.apiable.io/products/weather-data/plans">Pirate Weather</a> | <a href="https://openweathermap.org/price">OpenWeatherMap</a>]]></string>
+    <string name="weather_last_update_never">Никогда</string>
+    <string name="custom_location_title">Своё местоположение</string>
+    <string name="custom_location_summary">Использовать выбранное вручную местоположение</string>
+    <string name="weather_custom_location_title">Местоположение</string>
+    <string name="weather_custom_location_missing">Указать своё местоположение</string>
+    <string name="grant_location_permission_title">Предоставить доступ к местоположению</string>
+    <string name="grant_location_permission_summary">Необходимо для автоматического определения местоположения</string>
+    <string name="weather_icon_pack_title">Набор значков погоды</string>
+    <string name="icon_theme_title">Тема значков</string>
+    <string name="theme_system">Как в системе</string>
+    <string name="theme_light">Светлая</string>
+    <string name="theme_dark">Тёмная</string>
+
+    <!-- OWM / Pirate Weather / Visual Crossing API -->
     <string name="owm_key">Пользовательский ключ OWM</string>
     <string name="pirate_weather_key">Ключ API Pirate Weather</string>
+    <string name="service_disabled">Отключено</string>
+    <string name="omnijaws_provider_disabled">Отключено</string>
+    <string name="api_key_note">Для работы Pirate Weather необходим ключ API, а для OpenWeatherMap рекомендуется указать собственный ключ OWM. Нажмите на поле «Время последнего обновления», чтобы принудительно обновить данные и проверить ключи.</string>
+    <string name="api_links_note"><![CDATA[Получить ключи API: <a href="https://pirate-weather.apiable.io/products/weather-data/plans">Pirate Weather</a> | <a href="https://openweathermap.org/price">OpenWeatherMap</a>]]></string>
 
     <!-- Dashboard -->
     <string name="menu">Меню</string>
-    <string name="temperature_low">Низкая</string>
-    <string name="temperature_high">Высокая</string>
+    <string name="update">Обновить</string>
+    <string name="settings_title">Настройки</string>
+    <string name="omnijaws_settings_title">Настройки</string>
+    <string name="temperature_low">Мин.</string>
+    <string name="temperature_high">Макс.</string>
     <string name="dashboard_error_subtitle">Проверьте настройки или попробуйте обновить</string>
-    <string name="dashboard_provider_attribution">Данные о погоде получены от %1$s</string>
+    <string name="omnijaws_dashboard_error_subtitle">Проверьте настройки или попробуйте обновить</string>
+    <string name="dashboard_provider_attribution">Данные о погоде предоставлены %1$s</string>
+
+    <!-- Dashboard Errors -->
+    <string name="omnijaws_error_network">Нет подключения к сети</string>
+    <string name="omnijaws_error_location">Не удалось определить местоположение</string>
+    <string name="omnijaws_error_disabled">Служба погоды отключена</string>
 
     <!-- Forecast card -->
     <string name="forecast_card_hourly_title">Почасовой прогноз</string>
-    <string name="forecast_card_title">Многодневный прогноз</string>
-    <string name="forecast_show_more">Больше</string>
-    <string name="forecast_show_less">Меньше</string>
+    <string name="forecast_card_title">Прогноз на несколько дней</string>
+    <string name="forecast_show_more">Показать больше</string>
+    <string name="forecast_show_less">Свернуть</string>
     <string name="forecast_today">Сегодня</string>
+    <string name="omnijaws_hourly_now">Сейчас</string>
 
     <!-- Detail card titles -->
-    <string name="detail_feels_like">Ощущается</string>
+    <string name="detail_feels_like">Ощущается как</string>
     <string name="detail_uv_index">УФ-индекс</string>
     <string name="detail_humidity">Влажность</string>
     <string name="detail_wind">Ветер</string>
@@ -95,7 +104,14 @@
     <string name="visibility_level_good">Хорошая</string>
     <string name="visibility_level_moderate">Умеренная</string>
     <string name="visibility_level_poor">Низкая</string>
-    <string name="visibility_subtitle">км \u00b7 %1$s</string>
+    <string name="omnijaws_visibility_level_poor">Низкая</string>
+
+    <!-- Distance units -->
+    <string name="omnijaws_unit_km">км</string>
+    <string name="omnijaws_unit_mi">миль</string>
+
+    <!-- %1$s is the unit, %2$s is the visibility level, e.g. "км · Отличная" -->
+    <string name="visibility_subtitle">%1$s \u00b7 %2$s</string>
 
     <!-- Dew point levels -->
     <string name="dew_point_dry">Сухо</string>
@@ -112,67 +128,90 @@
     <string name="pressure_level_high">Высокое</string>
 
     <!-- Daylight duration -->
-    <string name="daylight_duration_format">%1$dч %2$dм</string>
+    <string name="daylight_duration_format">%1$d ч %2$d м</string>
 
     <!-- Service -->
-    <string name="omnijaws_service_unkown">Нет данных погоды</string>
+    <string name="omnijaws_service_unkown">Нет данных о погоде</string>
     <string name="omnijaws_service_waiting">Ожидание \u2026</string>
-    <string name="omnijaws_service_error">Ошибка загрузки данных о погоде</string>
     <string name="omnijaws_service_init">Ожидание\u2026</string>
     <string name="omnijaws_service_progress">Обновление\u2026</string>
-    <string name="omnijaws_service_disabled">Служба отключена</string>
-    <string name="omnijaws_current_text">Только что</string>
-    <string name="omnijaws_city_unkown">Неизвестный</string>
-    <string name="omnijaws_service_error_long">Ошибка загрузки данных о погоде</string>
+    <string name="omnijaws_service_error">Ошибка загрузки данных о погоде</string>
+    <string name="omnijaws_service_last_update">Последнее обновление:</string>
+    <string name="omnijaws_city_unkown">Неизвестно</string>
     <string name="omnijaws_detail_header">Погода</string>
     <string name="omnijaws_label_default">Погода</string>
+    <string name="service_error">Ошибка</string>
 
     <!-- Location -->
     <string name="location_browse_activity_title">Выбор местоположения</string>
     <string name="location_query_hint">Поиск местоположения</string>
+    <string name="weather_select_location">Выбрать местоположение</string>
+    <string name="weather_progress_title">Проверка местоположения</string>
+    <string name="weather_custom_location_dialog_title">Введите местоположение</string>
 
     <!-- Widget -->
-    <string name="weather_widget">Погода</string>
-    <string name="weather_widget_desc">Текущая погода и прогноз на 4 дня</string>
-    <string name="with_forecast_title">С прогнозом на 4 дня и деталями</string>
-    <string name="show_background_title">Стиль фона</string>
-    <string name="theme_system">Как в системе</string>
-    <string name="theme_dark">Тёмная</string>
-    <string name="theme_light">Светлая</string>
+    <string name="weather_widget">Виджет погоды</string>
+    <string name="weather_widget_desc">Текущая погода и прогноз на несколько дней</string>
+    <string name="omnijaws_service_disabled">Служба отключена</string>
+    <string name="omnijaws_service_error_long">Ошибка загрузки данных о погоде</string>
+    <string name="omnijaws_service_error_location">Местоположение недоступно</string>
+    <string name="omnijaws_service_error_network">Нет подключения к сети</string>
     <string name="color_theme_title">Тема</string>
+    <string name="theme_follow_widget">Как в виджете</string>
+    <string name="theme_follow_app">Как в приложении</string>
     <string name="bg_transparency_title">Прозрачность фона</string>
     <string name="trans_semi">Полупрозрачный</string>
     <string name="trans_full">Прозрачный</string>
     <string name="trans_solid">Сплошной</string>
 
-    <string name="omnijaws_service_error_location">Местоположение недоступно</string>
-    <string name="omnijaws_service_error_network">Нет сети</string>
-
-
-    <!-- Categories -->
-
-    <!-- Location & permissions -->
-    <string name="custom_location_summary">Использовать выбранное вручную местоположение</string>
-    <string name="grant_location_permission_title">Предоставить доступ к местоположению</string>
-    <string name="grant_location_permission_summary">Необходимо для автоматического определения местоположения</string>
-
-    <!-- Dashboard & UI -->
-    <string name="weather_last_update_never">Никогда</string>
-
-    <!-- Weather details -->
-
-    <!-- Dew point levels -->
-
-    <!-- Forecast -->
-
-    <!-- Levels -->
-
-    <!-- Themes & icons -->
-    <string name="icon_theme_title">Тема значков</string>
-    <string name="theme_follow_app">Как в приложении</string>
-    <string name="theme_follow_widget">Как в виджете</string>
-
-    <!-- UV levels -->
-
-    <!-- Visibility levels -->
+    <!-- Weather condition description -->
+    <string name="omnijaws_weather_0">Торнадо</string>
+    <string name="omnijaws_weather_1">Тропический шторм</string>
+    <string name="omnijaws_weather_2">Ураган</string>
+    <string name="omnijaws_weather_3">Сильная гроза</string>
+    <string name="omnijaws_weather_4">Гроза</string>
+    <string name="omnijaws_weather_5">Дождь со снегом</string>
+    <string name="omnijaws_weather_6">Дождь с мокрым снегом</string>
+    <string name="omnijaws_weather_7">Снег с мокрым снегом</string>
+    <string name="omnijaws_weather_8">Ледяная морось</string>
+    <string name="omnijaws_weather_9">Морось</string>
+    <string name="omnijaws_weather_10">Ледяной дождь</string>
+    <string name="omnijaws_weather_11">Ливень</string>
+    <string name="omnijaws_weather_12">Ливень</string>
+    <string name="omnijaws_weather_13">Небольшой снег</string>
+    <string name="omnijaws_weather_14">Кратковременный снег</string>
+    <string name="omnijaws_weather_15">Метель</string>
+    <string name="omnijaws_weather_16">Снег</string>
+    <string name="omnijaws_weather_17">Град</string>
+    <string name="omnijaws_weather_18">Мокрый снег</string>
+    <string name="omnijaws_weather_19">Пыль</string>
+    <string name="omnijaws_weather_20">Туман</string>
+    <string name="omnijaws_weather_21">Дымка</string>
+    <string name="omnijaws_weather_22">Задымление</string>
+    <string name="omnijaws_weather_23">Порывистый ветер</string>
+    <string name="omnijaws_weather_24">Ветрено</string>
+    <string name="omnijaws_weather_25">Холодно</string>
+    <string name="omnijaws_weather_26">Облачно</string>
+    <string name="omnijaws_weather_27">Преимущественно облачно</string>
+    <string name="omnijaws_weather_28">Преимущественно облачно</string>
+    <string name="omnijaws_weather_29">Переменная облачность</string>
+    <string name="omnijaws_weather_30">Переменная облачность</string>
+    <string name="omnijaws_weather_31">Ясно</string>
+    <string name="omnijaws_weather_32">Солнечно</string>
+    <string name="omnijaws_weather_33">Малооблачно</string>
+    <string name="omnijaws_weather_34">Малооблачно</string>
+    <string name="omnijaws_weather_35">Дождь с градом</string>
+    <string name="omnijaws_weather_36">Жарко</string>
+    <string name="omnijaws_weather_37">Местами грозы</string>
+    <string name="omnijaws_weather_38">Рассеянные грозы</string>
+    <string name="omnijaws_weather_39">Местами ливни</string>
+    <string name="omnijaws_weather_40">Ливневый дождь</string>
+    <string name="omnijaws_weather_41">Сильный снег</string>
+    <string name="omnijaws_weather_42">Местами снегопад</string>
+    <string name="omnijaws_weather_43">Сильный снег</string>
+    <string name="omnijaws_weather_44">Переменная облачность</string>
+    <string name="omnijaws_weather_45">Грозовой ливень</string>
+    <string name="omnijaws_weather_46">Снегопад</string>
+    <string name="omnijaws_weather_47">Местами грозовые ливни</string>
+    <string name="omnijaws_weather_3200">Нет данных</string>
 </resources>
